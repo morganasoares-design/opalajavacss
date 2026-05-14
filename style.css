@@ -1,0 +1,41 @@
+/* Define o estilo geral da página */
+body {
+    font-family: Arial, sans-serif;
+    background-color: #98c8f6;
+    text-align: center;
+    padding: 0;
+    margin: 0;
+}
+
+.minha-imagem {
+    background-image: url('opala.webp'); /* Caminho da imagem */
+    background-size: cover; /* Ajusta a imagem para cobrir a área */
+    background-position: center; /* Centraliza a imagem */
+    width: 100%; /* Largura desejada */
+    height: 600px; /* Altura desejada */
+}
+
+/* Estiliza o título principal */
+h1 {
+    color: #e3f477;
+}
+
+/* Estiliza o parágrafo */
+p {
+    font-size: 20px;
+    color: #333333;
+}
+
+/* Estiliza o botão */
+button {
+    background-color: #1c1b1b;
+    color: rgb(203, 241, 52);
+    padding: 10px 20px;
+    cursor: pointer;
+    border-radius: 5px; /* Borda levemente arredondada (opcional) */
+}
+
+/* Efeito quando o mouse passa por cima do botão */
+button:hover {
+    background-color: #175ee0;
+}
